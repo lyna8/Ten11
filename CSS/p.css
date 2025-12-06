@@ -1,0 +1,51 @@
+*{
+    margic:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+
+    width: 600px;
+    margin:0 auto;
+}
+.Header,.Footer{
+    width: 100%;
+    border: 0px solid black;
+    padding: 10px 20px;
+    text-align: center;
+}
+.Nav{
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+    margin-top: 10px;
+    border: 0px solid black;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.Section{
+    width: 20%;
+    border: 0px solid black;
+    padding: 70px 70px 70px 30px;
+}
+.Aside{
+    width:20%;
+    border: 0px solid black;
+    padding:  70px 70px 70px 30px;
+}
+.Footer{
+    margin-top: 10px;
+    text-align: center;
+}
+.Maincontent{
+    width: 58%;
+    border: 0px solid black;
+    padding-top:70px ;
+    text-align:center ;
+} 
+.Header,.Footer,.Nav,.Maincontent,.Section,.Aside{
+    background-color: rgba(245, 255, 196, 0.963)
+}

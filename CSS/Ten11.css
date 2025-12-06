@@ -1,0 +1,411 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto",sans-serif;
+}
+header{
+    width: 100%;
+    background-color: white;
+    padding: 10px 151px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.header-icon{
+    font-size: 30px;
+}
+.header .header-right{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.header .header-right .logic{
+    font-size: 25px;
+}
+.header .header-right .search-menu{
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+    
+.header .header-right .search-menu input{
+    padding: 3px 5px;
+    background-color:unset ;
+    border: none;
+    outline: none;
+}
+.header .header-right .search-menu input::placeholder{
+    color: rgb(124, 124, 124);
+}
+input {
+    font-size: 27px;
+    border-radius: 6px;
+    border: none;
+    outline: none;  
+    border-color: gray;
+}
+.header-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 20px;
+}
+.header-right .search-menu {
+    font-size: 25px;    
+}
+.search {
+    position: relative;
+    left: -10px;
+}
+.bell {
+    margin-left: 10px;
+}
+.gear {
+    margin-left: 10px;
+}
+.login {
+    margin-left: 10px;
+}
+.footer-top {
+    width: 100%;
+    height: 80px;
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-top .text1 {
+    position: relative;
+    left: 120px;
+}
+.footer-top .text2 {
+    position: relative;
+    top: 20px;
+    left: -250px;
+}
+.image-main {
+    width: 100%;
+    height: 100vh;
+}
+.image-main img {
+    width: 100%;
+    height: 100%;
+}
+.top-menu {
+    width: 100%;
+    height: 100vh;
+    padding: 200px;
+    position: relative;
+    top: -150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top-menu .menu-men{
+    width: 48%;
+    height: 100%;
+}
+.image-men {
+    width: 100%;
+}
+.top-menu .menu-women {
+    width: 48%;
+    height: 100%;
+}
+.image-women {
+    width: 100%;
+}
+.top-menu .menu-women .women{
+    width: 605px;
+    height: 50px;
+    position: relative;
+    top: 5px;
+    border-radius: 5px;
+}
+.top-menu .menu-men .men{
+    width: 605px;
+    height: 50px;
+    position: relative;
+    top: 5px;
+    border-radius: 5px;
+    
+}
+.top-pic{
+    width: 100%;
+    height:570px;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px 160px;
+    gap: 50px;
+    top: -100px;
+}
+.pic1 ,.pic2 ,.pic3 ,.pic4 {
+    width: 24%;
+    height: 100%;
+    /* background-color: rebeccapurple; */
+}
+.top-pic .pic2 .img-2{
+    width: 100%;
+    height: 60vh;
+}
+.top-pic .pic3 .img-3{
+    width: 100%;
+    height: 60vh;
+}
+.top-pic .pic4 .img-4{
+    width: 100%;
+    height: 60vh;
+}
+.top-pic .pic1 .img-1{
+    width: 100%;
+    height: 60vh;
+}
+
+.pic1 .img-1{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 60vh;
+    transition: 0.6s;
+}
+.pic2 .img-2{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 60vh;
+    transition: 0.6s;
+}
+.pic3 .img-3{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 60vh;
+    transition: 0.6s;
+}
+.pic4 .img-4{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 60vh;
+    transition: 0.6s;
+}
+.character h1{
+    padding: 200px 0 0 200px;
+    font-size: 30px;
+    margin-top: 20px;
+}
+.top-pic .pic1 .p{
+    padding: 180px;
+}
+.discount {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.dis {
+    margin-left: 10px;
+    text-decoration: line-through;
+}
+.pink {
+    color:pink
+}
+.pay {
+    margin-right: 90px;
+}
+.name-clothes {
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.pic1 .img-1:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.pic3 .img-3:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.pic2 .img-2:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.pic4 .img-4:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.icon-save {
+    margin-right: 20px;
+}
+
+.pink-box,.blue-box,.brown-box,.gray-box,.blue-box,.white-box {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    margin-top: 10px;
+    
+}
+.blue-box{
+    background-color: blue;
+}
+.brown-box{
+    background-color:brown
+}
+.white-box{
+    background-color:blanchedalmond;
+}
+.gray-box{
+    background-color: gray;
+}
+.top-pic1{
+    width: 100%;
+    height:570px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px 160px;
+    gap: 50px;
+    top: -100px;
+}
+.pic11 ,.pic12 ,.pic13 ,.pic14 {
+    width: 24%;
+    height: 100%;
+}
+
+.top-pic1 .pic11 .img-11{
+    width: 100%;
+    height: 60vh;
+}
+.top-pic1 .pic12 .img-12{
+    width: 100%;
+    height: 60vh;
+}
+.top-pic1 .pic13 .img-13{
+    width: 100%;
+    height: 60vh;
+}
+.top-pic1 .pic14 .img-14{
+    width: 100%;
+    height: 60vh;
+}
+.pic11 .img-11:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.pic12 .img-12:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.pic13 .img-13:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.pic14 .img-14:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(2px 3px 6px rgb(218, 80, 202));    
+}
+.white,.pink1,.brown,.orange ,.green,.gray,.blue{
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.white{
+    background-color: white;
+}
+.gray{
+    background-color: gray;
+}
+.blue{
+    background-color: rgb(0, 132, 255);
+}
+.orange{
+    background-color: orange;
+}
+.brown{
+    background-color: brown;
+}
+.pink1{
+    background-color: pink;
+}
+.green{
+    background-color: green;
+}
+.top-pic1{
+    padding-top:100px ;
+}
+.cha{
+    display: flex;
+    justify-content: space-between;
+    padding:10px 0 ;
+    background-color: #20232A;;
+    color: white;
+    gap: 10px;
+    margin-top: 180px;
+    width: 100%;
+}
+.power{
+    display: flex;
+    justify-content: center;
+    padding: 5px 15px;
+    text-align: center;
+    margin-left: 550px;
+
+}
+.cha .cha1 .icon{
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.cha .cha1{
+    margin-left: 200px;
+}
+.cha .cha2{
+    margin-right: 100px;
+    margin-left: 100px;
+}
+.cha .cha3{
+    margin-right: 200px;
+    
+}
+.cha .cha4{
+    margin-right: 0px;
+}
+.cha .cha1 h2{
+    margin-bottom: 10px;
+}
+.cha .cha2 h2{
+    margin-bottom: 10px;
+}
+.cha .cha3 h2{
+    margin-bottom: 10px;
+}
+.cha .cha4 h2{
+    margin-bottom: 10px;
+}
+.top-pic1 .pic11 .cost{
+    margin-top: 10px;
+}
+.top-pic1 .pic12 .cost{
+    margin-top: 10px;
+}
+.top-pic1 .pic13 .cost{
+    margin-top: 10px;
+}
+.top-pic1 .pic14 .cost{
+    margin-top: 10px;
+}
+.cha .cha4 .lastpic{
+    width: 70%;
+}
+.cost1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}

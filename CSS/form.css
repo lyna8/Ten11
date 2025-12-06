@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:black;
+}
+.contaner{
+    width: 500px;
+    height: 700px;
+    border: 4px solid yellow;
+    background-color:black;
+    color:yellow;
+    margin: 0 auto;
+}
+.feedback{
+    height: 50px;
+    text-align: center;
+}
+.feedback p{
+    padding: 10px;
+}
+.input{
+    width: 80%;
+    padding: 10px 0;
+}
+.label input{
+    margin-top: 10px;
+}
+.char1{
+    text-align: center;
+    padding: 10px;
+    margin: 10px 10px;
+}
+.char2 input{
+    margin-top: 15px;
+    width: 100%;
+    padding: 20px;
+    border: 2px solid yellow;
+}
+.button{
+    width: 100%;
+}

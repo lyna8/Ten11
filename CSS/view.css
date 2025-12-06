@@ -1,0 +1,59 @@
+*{
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+}
+.contaner{
+    width: 300px;
+    height: 600px;
+    background-color: white;
+    border-radius: 5px;
+}
+.character{
+    text-align: center;
+}
+.character h3{
+    margin: 5px;
+    color: pink;
+}
+.character h4{
+    color:gray;
+    margin: 20px;
+}
+.profile button{
+    background-color: blueviolet;
+    border-radius: 15px;
+    width: 120px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+}
+.character h2{
+    
+    color: black;
+}
+.contaner .pic .img{
+    border-radius: 50%;
+    object-fit: cover;
+    height: 150%;x;
+    width:px;
+    position: relative;
+    left: 50%;
+    top: -50%;
+    transform: translate(-50%,0);
+    overflow: hidden;
+}
+.contaner .header{
+    background-color: blueviolet;
+    width: 100%;
+    height: 100px;
+   
+}
+.contaner.middle{
+    text-align: center;
+    position: relative;
+    
+}

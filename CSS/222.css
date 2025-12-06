@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#container{
+    width: 800px;
+    margin: 0 auto;
+    text-align: center;
+   
+}
+.Header{
+    width: 100%;
+    background-color: azure;
+    margin: 10px;
+    color:aquamarine;
+    border:3px solid black;
+    box-sizing: border-box;
+
+}
+#Navigation{
+    width: 100%;
+    background-color: azure;
+    margin: 10px;
+    color: aquamarine;
+    text-align:center;
+    box-sizing: border-box;
+    border:3px solid black;
+    font-size:20px;
+    padding: 10px 20px 10px 20px;
+    box-sizing: border-box;
+}
+#content{
+   
+    color: aquamarine;
+    text-align:center;
+    background-color: azure;
+    box-sizing: border-box;
+    border:3px solid black;
+    font-size:20px;
+}
+#footer{
+    width: 100%;
+    background-color: azure;
+    margin: 10px;
+    color: aquamarine;
+    text-align:center;
+    box-sizing: border-box;
+    border:3px solid black;
+    padding: 10px 20px 10px 20px;
+    font-size:20px;
+}

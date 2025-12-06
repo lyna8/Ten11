@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: cornflowerblue;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 20px;
+}
+.navigation .nav-logo img{
+    width: 100px;
+}
+.navigation .nav-menu1{
+    display: flex;
+    list-style: none;
+}
+.navigation .nav-menu1 .nav-link{
+    padding: 20px;
+    size: 4;
+    color: black;
+}
+.navigation .nav-menu1 .menu2 .P{
+    padding: 0 20px 0 0;
+}
+.navigation .nav-menu1 button{
+    align-items: center;
+    width: 200px;
+    height: 50px;
+    color: white;
+    background-color: red;
+    border-radius:20px;
+
+}
+.navigation .nav-menu1 .menu2 {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+.navigation .nav-menu1 .menu2 .E {
+    padding: 0 0 0 20px;
+
+}
